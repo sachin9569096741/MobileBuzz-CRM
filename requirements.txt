@@ -1,0 +1,1 @@
+fastapi>=0.115\nuvicorn[standard]>=0.30\nsqlalchemy>=2.0\npydantic-settings>=2.5\npython-jose[cryptography]>=3.3\npasslib[bcrypt]>=1.7\nemail-validator>=2.2\n
